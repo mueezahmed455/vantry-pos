@@ -1,5 +1,7 @@
 # vantry-pos
 
+[![CI](https://github.com/mueezahmed455/vantry-pos/actions/workflows/ci.yml/badge.svg)](https://github.com/mueezahmed455/vantry-pos/actions/workflows/ci.yml)
+
 Offline-first UK retail POS checkout core written in pure Rust (`std` only, zero external crates, edition 2024).
 
 ## Implemented
